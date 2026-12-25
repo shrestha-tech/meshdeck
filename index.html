@@ -25,13 +25,13 @@
 <meta name="twitter:image" content="https://shrestha-tech.github.io/meshdeck/og.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"SoftwareApplication","name":"MeshDeck","description":"Shows an Android phone's notifications, calls, text messages, contacts, photos, music and files on a Mac or Windows PC over the local network. No cloud, no account, no telemetry.","applicationCategory":"UtilitiesApplication","operatingSystem":"Android 10 or later, macOS 13 or later, Windows 10 or later","softwareVersion":"0.3.5","releaseNotes":"https://github.com/shrestha-tech/meshdeck/releases/tag/v0.3.5","downloadUrl":"https://github.com/shrestha-tech/meshdeck/releases/latest","url":"https://shrestha-tech.github.io/meshdeck/","image":"https://shrestha-tech.github.io/meshdeck/og.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Shrestha Tech","url":"https://github.com/shrestha-tech"}},
+{"@type":"SoftwareApplication","name":"MeshDeck","description":"Shows an Android phone's notifications, calls, text messages, contacts, photos, music and files on a Mac or Windows PC over the local network. No cloud, no account, no telemetry.","applicationCategory":"UtilitiesApplication","operatingSystem":"Android 10 or later, macOS 13 or later, Windows 10 or later","softwareVersion":"0.3.6","releaseNotes":"https://github.com/shrestha-tech/meshdeck/releases/tag/v0.3.6","downloadUrl":"https://github.com/shrestha-tech/meshdeck/releases/latest","url":"https://shrestha-tech.github.io/meshdeck/","image":"https://shrestha-tech.github.io/meshdeck/og.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Shrestha Tech","url":"https://github.com/shrestha-tech"}},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Does MeshDeck need an account or the internet?","acceptedAnswer":{"@type":"Answer","text":"No. Your phone and computer talk directly over your local network. There is no account, no cloud service and no telemetry. To use it away from home you can put both devices on a private network such as Tailscale and pair by address."}},
 {"@type":"Question","name":"Is it safe?","acceptedAnswer":{"@type":"Answer","text":"Each device has its own key. You pair by checking that both screens show the same code, and all traffic is encrypted with TLS 1.3 between the two paired devices. Your phone stays hidden on the network until you make it visible to pair, and every feature has its own switch per computer, off by default."}},
 {"@type":"Question","name":"Does the call sound play on my computer?","acceptedAnswer":{"@type":"Answer","text":"No. MeshDeck shows who is calling and lets you answer, decline, end or dial from the computer, but the call audio stays on the phone."}},
 {"@type":"Question","name":"Why does my computer warn me when I open it?","acceptedAnswer":{"@type":"Answer","text":"This preview is not signed with a paid developer certificate. On a Mac, if it is blocked, open System Settings, then Privacy &amp; Security, and choose Open Anyway. On Windows, choose More info and then Run anyway. You can compare the file's SHA-256 checksum with the SHA256SUMS file on the release page."}},
-{"@type":"Question","name":"Which systems are supported?","acceptedAnswer":{"@type":"Answer","text":"The phone app needs Android 10 or later. The computer app runs on macOS 13 or later and Windows 10 or 11. An Ubuntu package is planned."}}
+{"@type":"Question","name":"Which systems are supported?","acceptedAnswer":{"@type":"Answer","text":"The phone app needs Android 10 or later. The computer app runs on macOS 13 or later and Windows 10 or 11, plus an Ubuntu 24.04 package (new, not yet tested on a real PC)."}}
 ]}]}
 </script>
 <style>
@@ -84,7 +84,7 @@ code{background:var(--card);border:1px solid var(--line);border-radius:6px;paddi
   <h1>Your phone, on your desktop.<br>Over your own Wi-Fi.</h1>
   <p class="lead">See your Android phone's notifications, answer calls, read texts, browse contacts, photos and files from your Mac or Windows PC. No cloud, no account, no telemetry.</p>
   <div class="btns">
-    <a class="btn" href="#download">Download MeshDeck 0.3.5</a>
+    <a class="btn" href="#download">Download MeshDeck 0.3.6</a>
     <a class="btn alt" href="https://github.com/shrestha-tech/meshdeck/releases/latest">Release notes</a>
   </div>
   <p class="note">Free preview for Android 10+, macOS 13+ and Windows 10/11.</p>
@@ -108,7 +108,7 @@ code{background:var(--card);border:1px solid var(--line);border-radius:6px;paddi
 
 <section id="download" aria-labelledby="d">
   <h2 id="d">Download</h2>
-  <p class="sub">Version 0.3.5 (preview), built locally. Each file's checksum is on the release page.</p>
+  <p class="sub">Version 0.3.6 (preview), built locally. Each file's checksum is on the release page.</p>
   <div class="grid">
     <div class="card dl"><h3>Android phone app</h3><p>Android 10 or later. Install the APK, then open it.</p>
       <a class="btn" href="https://github.com/shrestha-tech/meshdeck/releases/latest/download/meshdeck-android.apk">Download APK</a></div>
@@ -116,8 +116,10 @@ code{background:var(--card);border:1px solid var(--line);border-radius:6px;paddi
       <a class="btn" href="https://github.com/shrestha-tech/meshdeck/releases/latest/download/meshdeck-macos.zip">Download for Mac</a></div>
     <div class="card dl"><h3>Windows</h3><p>Windows 10 or 11, 64-bit. If Windows warns, choose More info, then Run anyway.</p>
       <a class="btn" href="https://github.com/shrestha-tech/meshdeck/releases/latest/download/meshdeck-windows-x64.exe">Download for Windows</a></div>
+    <div class="card dl"><h3>Ubuntu</h3><p>Ubuntu 24.04, 64-bit. Install the package with your software installer or <code>sudo apt install ./meshdeck_0.3.6_amd64.deb</code>.</p>
+      <a class="btn" href="https://github.com/shrestha-tech/meshdeck/releases/latest/download/meshdeck_0.3.6_amd64.deb">Download for Ubuntu</a></div>
   </div>
-  <p class="note">These preview builds are not signed with a paid developer certificate, which is why your system shows a warning. Ubuntu package: planned.</p>
+  <p class="note">These preview builds are not signed with a paid developer certificate, which is why your system shows a warning.</p>
 </section>
 
 <section id="pair" aria-labelledby="p">
@@ -138,7 +140,7 @@ code{background:var(--card);border:1px solid var(--line);border-radius:6px;paddi
   <details><summary>Is it safe?</summary><p>Each device has its own key. You pair by checking that both screens show the same code, and everything is encrypted with TLS 1.3 between the two paired devices. Every feature has its own switch per computer, off by default.</p></details>
   <details><summary>Does the call sound play on my computer?</summary><p>No. You can answer, decline, end or dial from the computer, but the call audio stays on the phone.</p></details>
   <details><summary>Why does my computer warn me when I open it?</summary><p>This preview is not signed with a paid developer certificate. On a Mac, if it is blocked, open System Settings, then Privacy &amp; Security, and choose Open Anyway. On Windows, choose More info, then Run anyway. You can check the download against the SHA-256 checksums on the release page.</p></details>
-  <details><summary>Which systems are supported?</summary><p>The phone app needs Android 10 or later. The computer app runs on macOS 13 or later and Windows 10 or 11. An Ubuntu package is planned.</p></details>
+  <details><summary>Which systems are supported?</summary><p>The phone app needs Android 10 or later. The computer app runs on macOS 13 or later and Windows 10 or 11, plus an Ubuntu 24.04 package (new, not yet tested on a real PC).</p></details>
 </section>
 </main>
 
